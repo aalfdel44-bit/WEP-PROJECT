@@ -10,3 +10,96 @@ section{margin:20px 0;}
 aside{float: right;
 width:250px;
 font-style:italic;}
+
+
+/* NutriLife Website CSS */
+
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f9f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header style */
+header {
+    background-color: #16445b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation menu */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main content */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+main {
+    width: 90%;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+section {
+    margin: 20px 0;
+}
+
+/* Aside section */
+aside {
+    float: right;
+    width: 250px;
+    font-style: italic;
+    background-color: #e0f2ef;
+    padding: 15px;
+}
+
+/* Footer style */
+footer {
+    background-color: #16445b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Responsive design for mobile */
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 95%;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px;
+    }
+
+    aside {
+        float: none;
+        width: auto;
+    }
+
+    video {
+        max-width: 100%;
+    }
+}
