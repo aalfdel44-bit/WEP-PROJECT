@@ -1,0 +1,355 @@
+/*CSS 2026 SC:30*/
+
+img{max-width: 100%;
+height: auto;}
+
+main{width:90%;
+margin:0 auto;
+overflow:auto;}
+
+section{margin:20px 0;}
+
+aside{float: right;
+width:250px;
+font-style:italic;}
+
+
+/* NutriLife Website CSS */
+
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f9f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header style */
+header {
+    background-color: #16445b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation menu */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main content */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+main {
+    width: 90%;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+section {
+    margin: 20px 0;
+}
+
+/* Aside section */
+aside {
+    float: right;
+    width: 250px;
+    font-style: italic;
+    background-color: #e0f2ef;
+    padding: 15px;
+}
+
+/* Footer style */
+footer {
+    background-color: #16445b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Responsive design for mobile */
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 95%;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px;
+    }
+
+    aside {
+        float: none;
+        width: auto;
+    }
+
+    video {
+        max-width: 100%;
+    }
+}
+
+/*contact us*/
+
+h2 {
+color: teal;
+}
+.contact-info {
+background-color: #e0f2ef;
+padding: 20px;
+border-radius: 8px;
+}
+.contact-form {
+background-color: white;
+padding: 20px;
+border-radius: 8px;
+}
+.contact-form label {
+display: block;
+}
+.contact-form input,
+.contact-form textarea {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+border: 1px solid #ccc;
+border-radius: 5px;
+box-sizing: border-box;
+}
+.contact-form button {
+background-color: #16445b;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+/*about*/
+
+.about-intro {
+background-color: #e0f2ef;
+padding: 20px;
+border-radius: 8px;
+}
+/*IMGES*/
+.home-image {
+width: 300px;
+max-width: 100%;
+height: auto;
+}
+/* Recipes Page */
+
+.recipes-page section {
+background-color: white;
+padding: 20px;
+margin: 20px 0;
+border-radius: 8px;
+}
+
+.recipes-page h2 {
+color: teal;
+}
+
+.recipes-page h3 {
+color: #16445b;
+}
+
+.recipes-page img {
+display: block;
+width: 300px;
+max-width: 100%;
+height: auto;
+margin: 15px 0;
+border-radius: 8px;
+}
+
+.recipes-page ul,
+.recipes-page ol {
+padding-left: 25px;
+line-height: 1.8;
+}
+
+.recipes-page li {
+margin-bottom: 8px;
+}
+
+.recipes-page table {
+width: 100%;
+border-collapse: collapse;
+margin: 15px 0;
+}
+
+.recipes-page caption {
+font-weight: bold;
+color: #16445b;
+margin-bottom: 10px;
+}
+
+.recipes-page th,
+.recipes-page td {
+border: 1px solid #ccc;
+padding: 12px;
+text-align: left;
+}
+
+.recipes-page th {
+background-color: #16445b;
+color: white;
+}
+
+.recipes-page td {
+background-color: #e0f2ef;
+}
+
+.recipes-page video,
+.recipes-page iframe {
+display: block;
+width: 400px;
+max-width: 100%;
+margin: 15px 0;
+border-radius: 8px;
+}
+
+.recipes-page video {
+height: auto;
+}
+
+.recipes-page iframe {
+aspect-ratio: 8 / 5;
+height: auto;
+border: none;
+}
+
+.recipes-page audio {
+display: block;
+width: 100%;
+max-width: 400px;
+margin: 15px 0;
+}
+
+@media screen and (max-width: 600px) {
+.recipes-page section {
+padding: 15px;
+}
+
+.recipes-page th,
+.recipes-page td {
+padding: 8px;
+}
+}/* Recipes Page */
+
+.recipes-page section {
+background-color: white;
+padding: 20px;
+margin: 20px 0;
+border-radius: 8px;
+}
+
+.recipes-page h2 {
+color: teal;
+}
+
+.recipes-page h3 {
+color: #16445b;
+}
+
+.recipes-page img {
+display: block;
+width: 300px;
+max-width: 100%;
+height: auto;
+margin: 15px 0;
+border-radius: 8px;
+}
+
+.recipes-page ul,
+.recipes-page ol {
+padding-left: 25px;
+line-height: 1.8;
+}
+
+.recipes-page li {
+margin-bottom: 8px;
+}
+
+.recipes-page table {
+width: 100%;
+border-collapse: collapse;
+margin: 15px 0;
+}
+
+.recipes-page caption {
+font-weight: bold;
+color: #16445b;
+margin-bottom: 10px;
+}
+
+.recipes-page th,
+.recipes-page td {
+border: 1px solid #ccc;
+padding: 12px;
+text-align: left;
+}
+
+.recipes-page th {
+background-color: #16445b;
+color: white;
+}
+
+.recipes-page td {
+background-color: #e0f2ef;
+}
+
+.recipes-page video,
+.recipes-page iframe {
+display: block;
+width: 400px;
+max-width: 100%;
+margin: 15px 0;
+border-radius: 8px;
+}
+
+.recipes-page video {
+height: auto;
+}
+
+.recipes-page iframe {
+aspect-ratio: 8 / 5;
+height: auto;
+border: none;
+}
+
+.recipes-page audio {
+display: block;
+width: 100%;
+max-width: 400px;
+margin: 15px 0;
+}
+
+@media screen and (max-width: 600px) {
+.recipes-page section {
+padding: 15px;
+}
+
+.recipes-page th,
+.recipes-page td {
+padding: 8px;
+}
+}
