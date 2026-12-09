@@ -1,45 +1,13 @@
 <!--contact page-->
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact Us - NutriLife</title>
 <link rel="stylesheet" href="stylesheet.css">
-<style>
-h1 {
-color: white;
-}
-h2 {
-color: teal;
-}
-.contact-info {
-background-color: #e0f2ef;
-padding: 20px;
-border-radius: 8px;
-}
-.contact-form {
-background-color: white;
-padding: 20px;
-border-radius: 8px;
-}
-input, textarea {
-width: 100%;
-padding: 10px;
-margin: 10px 0;
-border: 1px solid #ccc;
-border-radius: 5px;
-box-sizing: border-box;
-}
-button {
-background-color: #16445b;
-color: white;
-padding: 10px 20px;
-border: none;
-border-radius: 5px;
-cursor: pointer;
-}
-</style>
+<script src="script.js" defer></script>
 </head>
 <body>
 <header>
@@ -66,13 +34,11 @@ cursor: pointer;
 </section>
 <section class="contact-form">
 <h2>Send Us a Message</h2>
-<form>
+<form id="contactForm">
 <label for="name">Full Name:</label>
 <input type="text" id="name" name="name" placeholder="Enter your name" required>
 <label for="email">Email Address:</label>
 <input type="email" id="email" name="email" placeholder="Enter your email" required>
-<label for="subject">Subject:</label>
-<input type="text" id="subject" name="subject" placeholder="Enter subject" required>
 <label for="message">Your Message:</label>
 <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
 <button type="submit">Send Message</button>
@@ -80,6 +46,11 @@ cursor: pointer;
 </section>
 </main>
 <footer>
+<p>&copy; 2026 NutriLife | Eat Healthy, Live Better</p>
+</footer>
+</body>
+</html>
+
 <p>&copy; 2026 NutriLife | Eat Healthy, Live Better</p>
 </footer>
 </body>
