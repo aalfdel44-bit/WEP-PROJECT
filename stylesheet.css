@@ -148,3 +148,9 @@ background-color: #e0f2ef;
 padding: 20px;
 border-radius: 8px;
 }
+/*IMGES*/
+.home-image {
+width: 300px;
+max-width: 100%;
+height: auto;
+}
